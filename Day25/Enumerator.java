@@ -7,7 +7,7 @@ public class Enumerator {
         int i = 5;
         Status[] ss = Status.values();
         for(Status s : ss){
-            System.out.println(s);
+            System.out.println(s + " : " + s.ordinal());
         }
 
     }
