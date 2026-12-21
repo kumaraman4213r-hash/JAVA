@@ -16,13 +16,11 @@ public class Functionallnterface
 {
     public static void main(String[] args)
     {
-        A obj = new A()
-        {
-            public void show()
+        A obj =() ->  // lambda expression
             {
                 System.out.println("in show");
             }
-        };
+        ; 
         obj.show();
     }
 }
