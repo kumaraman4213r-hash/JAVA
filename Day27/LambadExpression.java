@@ -10,10 +10,8 @@ interface A
 public class LambadExpression {
 
     public static void main(String[] args) {
-        A obj =  (int i,int j) ->
-                {
-                    return i+j;
-                };
+        A obj =  ( i, j) ->  i+j;
+                
             
         
         int result = obj.add(5,4);
