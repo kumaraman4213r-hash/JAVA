@@ -6,7 +6,7 @@ public class TryAndCatch {
         try{
             j = 18/i;
         }
-        catch(Exception e){
+        catch(ArithmeticException e){
             System.out.println("Something went Wrong..");
         }
         System.out.println(j);
